@@ -1,0 +1,17 @@
+PHYSICAL SECURITY WALK-THROUGH
+
+1. Door Locks:
+   Check whether doors are properly locked.
+
+2. Computer Screens:
+   Check whether screens are locked when unattended.
+
+3. Access Badges:
+   Check whether authorized people use access badges.
+
+4. Tailgating:
+   Check whether people enter secure areas without
+   their own authorization.
+
+5. Visitor Management:
+   Check whether visitors are registered and escorted.
